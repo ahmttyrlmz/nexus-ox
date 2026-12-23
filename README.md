@@ -4,6 +4,8 @@
 
 **Bir telefon hattı. Üç çevrimiçi arkadaş. Kapatmakla bitmeyen pencereler.**
 
+## [▶ Tarayıcıda hemen oyna](https://ahmttyrlmz.github.io/nexus-ox/)
+
 **[Windows için indir · 32 MB](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Windows.zip)** &nbsp; · &nbsp; **[Yapay zekâ dahil tam paket · 1,31 GB](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Tam.zip)**
 
 [Kaynak ZIP · 5,7 MB](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Kaynak.zip) · [Oyun rehberi](nexus-ox/README.md) · [Windows kurulumu](#windows-sürümü) · [Katkıda bulun](#katkıda-bulun)
@@ -20,7 +22,9 @@ Nexus OX, Türkçe bir retro bilgisayar simülasyonu ve hayatta kalma oyunu. İs
 
 ## Hemen oyna
 
-[Kaynak ZIP’ini](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Kaynak.zip) bir klasöre çıkar. En hızlı başlangıç için **`nexus-ox/index.html`** dosyasını tarayıcıda aç. Masaya tıkla, **Bağlan** düğmesine bas ve modemin sesini dinle.
+**[Oyunu aç](https://ahmttyrlmz.github.io/nexus-ox/)**, masaya tıkla ve **Bağlan** düğmesine bas. Kurulum veya hesap gerekmez. GitHub Pages sürümünde skorlar bu tarayıcıda saklanır ve sohbet hazır yanıtlar kullanır. Yerel yapay zekâ için Windows sürümünü kullanabilirsin.
+
+Çevrimdışı oynamak için [kaynak ZIP’ini](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Kaynak.zip) bir klasöre çıkar ve **`nexus-ox/index.html`** dosyasını tarayıcıda aç.
 
 | | Tarayıcı | Yerel PHP | Windows x64 |
 | --- | :---: | :---: | :---: |
@@ -96,5 +100,5 @@ Nexus OX’un özgün kaynak kodu [MIT lisansı](LICENSE) ile sunulur. [Üçünc
 
 ---
 
-**English** · Nexus OX is an open-source Turkish desktop survival game set in Istanbul in 1999. Dial in, chat with three friends, explore a fictional web and spot simulated infections before the blue screen. Open `nexus-ox/index.html` to play. PHP adds a shared scoreboard. The optional Windows launcher adds an embedded browser and on-device AI chat.
+**English** · Nexus OX is an open-source Turkish desktop survival game set in Istanbul in 1999. Dial in, chat with three friends, explore a fictional web and spot simulated infections before the blue screen. [Play in your browser](https://ahmttyrlmz.github.io/nexus-ox/) or open `nexus-ox/index.html` offline. PHP adds a shared scoreboard. The optional Windows launcher adds an embedded browser and on-device AI chat.
 
