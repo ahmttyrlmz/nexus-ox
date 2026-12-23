@@ -1,0 +1,89 @@
+.modemWin .body,.chatWin .body{font:14px Tahoma,Arial;display:flex;flex-direction:column}
+.dialBanner,.chatTop{padding:15px;display:flex;align-items:center;gap:12px;color:#fff;background:linear-gradient(115deg,#00064f,#0052a0 90%)}
+.dialBanner>.icon,.chatTop>.icon{width:50px;height:50px}
+.dialBanner b{font:bold italic 30px Georgia;letter-spacing:-1px}
+.dialBanner span,.chatTop small{display:block;font-size:12px}
+.dialLights{display:flex;gap:7px;background:linear-gradient(#272828,#141818);margin-left:auto;padding:9px;box-shadow:var(--in)}
+.dialLights span{font:bold 10px monospace;color:#b7c8c9;text-align:center}
+.dialLights i{display:block;background:#244127;border:1px solid #000;border-radius:50%;width:10px;height:10px;margin:0 auto 4px}
+.dialLights[data-state=offline] span:first-child i,.dialLights[data-state=online] i,.dialLights[data-state=dialing] i{background:#88fc50;box-shadow:0 0 5px #51fe26}
+.dialLights[data-state=dialing] span:nth-child(odd) i{animation:lineBlink .26s steps(2) infinite}
+.dialLights[data-state=dialing] span:nth-child(even) i{animation:lineBlink .47s steps(2) infinite reverse}
+@keyframes lineBlink{50%{background:#244127;box-shadow:none}}
+.dialPanel{padding:12px 17px 16px}
+.dialPanel fieldset{margin:0 0 13px;padding:8px 12px 12px}
+.dialPanel fieldset div{display:flex;align-items:center;gap:8px;margin-top:6px}
+.dialPanel label{flex:1}
+.dialPanel b{font:14px Tahoma,Arial;background:#ddd;width:53%;padding:5px 7px}
+.lineLevel{margin:8px 0 17px;height:18px;padding:3px}
+.lineLevel i{display:block;height:100%;background:repeating-linear-gradient(to right,#000080 0 10px,transparent 10px 12px)}
+.dialControls{display:flex;justify-content:center;gap:10px}
+.dialControls button,.chatTop button,.sendChat button{padding:7px 13px;color:#111}
+.dialControls button:first-child{font-weight:bold;min-width:94px;outline:1px solid #000}
+#tray #chatTray,#netTray{position:relative;padding:0 2px}
+#chatTray:not(.connected) .icon,#netTray[data-state=offline] .icon{filter:grayscale(.9)}
+#chatTray small{position:absolute;top:-2px;right:0;background:#bf1809;color:#fff;font:bold 11px Arial;padding:1px 3px}
+#dm{position:absolute;right:10px;bottom:calc(var(--bar) + 8px);width:min(285px,94%);padding:3px;z-index:885}
+#dm button{color:white;box-shadow:none;cursor:pointer}
+#readDM{background:linear-gradient(125deg,#0a388b,#176bb5);width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 21px 11px 10px;font-size:13px}
+#readDM .icon{width:38px;height:38px}
+#readDM small{display:block;margin-top:3px;font-size:12px;line-height:1.35}
+#dismissDM{position:absolute;right:3px;top:3px;background:none;font-size:18px;width:24px;padding:2px}
+#glass:has(.cover) #dm{display:none}
+.chatWin{height:min(401px,95%)}
+.chatTop{padding:9px 14px;background:linear-gradient(120deg,#102d70,#207ac9)}
+.chatTop b{font:bold 22px Arial;letter-spacing:-.7px}
+.chatTop i{font-weight:normal}
+.chatTop button{margin-left:auto;font-size:12px}
+.chatTop>.icon{width:40px;height:40px}
+.chatPane{display:flex;gap:5px;padding:5px;min-height:0;flex:1}
+.friends{background:#fff;min-width:106px;padding:4px 3px}
+.friends button{display:flex;gap:4px;align-items:center;font-size:13px;width:100%;box-shadow:none;background:none;padding:5px 3px}
+.friends button.chosen{background:navy;color:white}
+.friends em{font-style:normal;font-weight:bold;color:#c10a00}
+.conversation{display:flex;flex-direction:column;flex:1;min-width:0;gap:5px}
+.buddyNote{padding:5px;color:#1d2940;background:#e5eaf1;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chatLog{background:#fff;overflow:auto;flex:1;padding:10px 12px;user-select:text;line-height:1.4;overflow-wrap:anywhere}
+.chatLog>div{margin-bottom:11px}
+.chatLog small{color:#5b6076}
+.messageLink{display:block;background:none;box-shadow:none;color:#0000bb;cursor:pointer;padding:2px 0;text-decoration:underline}
+.sendChat{display:flex;gap:5px}
+.sendChat input{width:0;flex:1;padding:5px;user-select:text}
+@container display (max-width:600px){
+  .chatPane{flex-direction:column}
+  .conversation{min-height:0}
+  .chatTop{padding:7px}
+  .chatTop b{font-size:17px}
+  .chatTop button{padding:6px}
+  .chatTop>.icon{width:29px;height:29px}
+  .friends{display:flex}
+  .friends button{justify-content:center;font-size:12px}
+  .friends .icon{width:16px}
+  .chatLog{padding:6px 8px;font-size:13px}
+  #tray #netTray{display:none}
+  .dialBanner{padding:12px 7px;gap:7px}
+  .dialBanner>.icon{width:29px;height:29px}
+  .dialBanner b{font-size:23px}
+  .dialLights{gap:4px;padding:7px}
+  .dialPanel{padding:10px}
+  .dialPanel b,.dialPanel{font-size:12px}
+  .dialControls button{padding:8px 6px}
+}
+@container display (max-width:355px){
+  .dialBanner>.icon,.chatTop>.icon{display:none}
+  #glass #lives .icon{display:none}
+  #glass #tray button{padding-inline:1px}
+  #glass #tray .icon{width:17px}
+  #glass #scan{min-width:39px}
+}
+@container display (max-height:365px){
+  .chatTop,.chatWin .status,.buddyNote,.dialBanner,.modemWin .status{display:none}
+  .chatWin .body{overflow:hidden}
+  .modemWin fieldset{display:none}
+}
+.typing{color:#455975;font-size:13px}
+.replyMode{font-size:12px}
+@container display (max-width:420px){.replyMode{font-size:10px}}
+.chatLog>div{white-space:pre-wrap}
+.chatLog em.typing{color:#0c614b;display:inline-block;background:#e0f5ee;padding:3px 5px}
+.chatWin .replyMode{white-space:normal}

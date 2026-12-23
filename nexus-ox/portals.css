@@ -1,0 +1,108 @@
+.webWin{height:min(502px,96%)}
+.site0 .mast{height:94px;padding:11px 6%}
+.site0 .mast h1{font-size:48px}
+.dateline span{margin-right:auto}
+.dateline{gap:14px}
+.site0 .directory button{padding-block:8px}
+.site0 .directory button:before{top:15px}
+.search99 .searchNet{font:12px Tahoma,Arial;color:#0000aa;background:none;box-shadow:none;cursor:pointer;padding:0;text-decoration:underline}
+.siteExternal{display:flex;flex-direction:column;overflow:hidden;background:#f7f7f4}
+.siteExternal iframe,.guestPane{width:100%;border:none;flex:1;min-height:0;background:white}
+.guestPane{display:grid;place-items:center;text-align:center;font:14px Tahoma,Arial;color:#334a5a}
+.embedNotice{font:12px Tahoma,Arial;padding:5px 8px;color:#2a2416;background:#fff8d8;border-bottom:1px solid #cfc493}
+#connection{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.webWin .status>div{min-width:0}
+.webWin.external .status>span{display:none}
+.filmBar,.yearBar{display:flex;align-items:center;gap:10px;padding:6px 11px;color:#fff}
+.filmBar{background:#191b21;border-bottom:3px solid #a3071d}
+.filmBar b{font:bold 23px Arial;letter-spacing:-1px}
+.filmBar span{background:#ba1023;padding:1px 4px;margin-left:2px}
+.filmBar input{margin-left:auto;max-width:36%;padding:3px 5px;font:13px Arial}
+.filmGrid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:10px;padding:9px}
+.filmGrid h3{margin-top:4px;font:bold 16px Arial}
+.author,.episodes small{color:#646464;font-size:12px;display:block;margin:4px 0}
+.filmGrid video{display:block;width:100%;aspect-ratio:432/270;background:#071121;max-height:47cqh}
+.oldPlayer{padding:3px;background:#c0c0c0}
+.oldPlayer video{cursor:pointer}
+.videoTools{display:flex;align-items:center;gap:2px;padding-top:3px}
+.videoTools button{width:23px;height:21px;padding:0;font:bold 12px Arial}
+.videoTools .icon{width:16px;height:16px}
+.videoTools input{flex:1;min-width:0;margin:0 5px;appearance:none;background:#888;box-shadow:inset 1px 1px #333,0 1px #fff;height:4px;cursor:pointer}
+.videoTools input::-webkit-slider-thumb{appearance:none;background:silver;box-shadow:var(--out);width:11px;height:17px}
+.videoTools input::-moz-range-thumb{border:none;border-radius:0;background:silver;box-shadow:var(--out);width:11px;height:17px}
+.videoTools output{font:bold 12px monospace;padding:4px 6px;box-shadow:var(--in);color:#b2ffa0;background:#101608}
+.filmGrid.cinema{display:block}
+.cinema .episodes{display:none}
+.cinema video{max-height:55cqh}
+.episodes>b{display:block;background:#eee;color:#333;padding:5px;font-size:13px;border-bottom:1px solid #bbb}
+.episodes button{display:flex;align-items:center;gap:6px;background:none;box-shadow:none;border-bottom:1px solid #ddd;color:#002d85;text-align:left;padding:8px 3px;cursor:pointer;width:100%;font:bold 13px Arial}
+.episodes img{width:43%;border:1px solid #555;aspect-ratio:432/270}
+.episodes button.watching{background:#f5e6d6}
+.episodes button:hover,.yearMenu button:hover{background:#dbe7f4}
+.feedback,.comments form,.postInput{display:flex;align-items:center;gap:8px}
+.feedback button,.owner,.postLink,.yearMenu button{box-shadow:none;background:none;padding:3px 0;color:#164988;font:bold 12px Arial;cursor:pointer}
+.feedback button:hover,.owner:hover,.postLink:hover{text-decoration:underline}
+.feedback [aria-pressed=true]{color:#922040}
+.comments{padding:4px 2px;background:#eff3f8}
+.comments p{font-size:12px;overflow-wrap:anywhere;margin:0 0 5px}
+.comments input,.postInput input{width:0;flex:1;padding:5px;min-width:0;user-select:text}
+.comments form button,.postInput button{padding:5px 7px;font:bold 12px Arial}
+.yearBar{background:#284f84;color:white;border-bottom:4px solid #152e4e;justify-content:space-between}
+.yearBar b{font:bold 24px Georgia;letter-spacing:-.8px}
+.yearGrid{display:grid;grid-template-columns:115px minmax(0,1fr);min-height:85%;font:13px/1.35 Arial}
+.yearGrid section{padding:10px}
+.yearMenu{background:#e7eef7;border-right:1px solid #bac9dc;padding:8px 5px}
+.yearMenu button,.yearMenu strong{display:block;width:100%;text-align:left;padding:6px}
+.yearMenu button.current{background:#335680;color:white}
+.yearMenu strong{margin-top:10px;color:#546780;border-top:1px solid #aebcd1}
+.postInput{padding-bottom:8px;border-bottom:1px solid #bdc8d1}
+.yearGrid article{display:flex;gap:8px;padding:9px 0;border-bottom:1px solid #bdc8d1}
+.postBody{flex:1;min-width:0}
+.postBody p{overflow-wrap:anywhere;margin-bottom:4px}
+.initial{width:33px;height:33px;color:white;background:#3c7194;text-align:center;padding:5px;font:bold 19px Georgia}
+.yearGrid article:nth-child(even) .initial{background:#546149}
+.owner{font-size:14px}
+.postBody>small{color:#666;margin-left:8px;font-size:11px}
+.postLink{display:flex;align-items:center;gap:8px}
+.postLink img{width:87px}
+#profileCard{padding:5px 0 10px;color:#234378;font-weight:bold}
+#profileCard small{display:block;font-weight:normal;margin-top:6px}
+#profileCard button{float:right;font:12px Arial;padding:3px 9px}
+@container(max-width:430px){
+  .filmGrid,.yearGrid{display:block}
+  .filmBar small{display:none}
+  .yearMenu{display:flex;gap:0;flex-wrap:wrap;padding:2px 0}
+  .yearMenu strong{display:none}
+  .yearMenu button{width:auto;padding:6px 4px;font-size:11px}
+  .yearBar b{font-size:19px}
+  .yearGrid section{padding:6px}
+  .initial{display:none}
+  .episodes img{width:24%}
+  .episodes button{padding:5px}
+  .site0 .mast{height:78px;padding-top:8px}
+  .site0 .mast h1{font-size:38px}
+  .site0 .dateline{gap:7px}
+  .site0 .dateline span{font-size:10px}
+  .site0 .directory button{padding:6px 1px 6px 10px}
+  .site0 .directory button:before{top:13px}
+  .site0 .directory small{font-size:11px}
+  .search99 input::placeholder{color:#555}
+  .search99{gap:5px;flex-wrap:wrap}
+  .search99 label{display:none}
+  .search99 input{font-size:13px}
+}
+@container display (max-height:505px){
+  .site0 .directory small{display:none}
+  .site0 .mast{height:65px;padding:6px 5%}
+  .site0 .mast h1{font-size:33px}
+  .site0 .directory button{padding-block:6px}
+}
+@container display (max-height:365px){
+  .site0 .mast{height:32px;padding:4px 6px}
+  .site0 .mast h1{font-size:22px}
+  .site0 .directory{grid-template-columns:repeat(3,minmax(0,1fr));margin-inline:1%}
+  .site0 .directory button{padding:4px 1px;font-size:13px;text-align:center}
+  .site0 .directory button:before{display:none}
+  .site0 .directory button:before{top:9px}
+  .filmGrid video{max-height:none}
+}

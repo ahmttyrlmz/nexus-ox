@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cs text eol=crlf
+*.webp binary
+*.webm binary
+*.jpg binary
+Nexus-OX-Windows/licenses/* -text linguist-vendored
+Nexus-OX-Windows/runtime/* -text linguist-vendored
+Nexus-OX-Windows/ai/LICENSE-LLVM-OpenMP -text linguist-vendored
+

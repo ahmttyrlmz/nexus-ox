@@ -1,0 +1,37 @@
+.gamesWin .body{padding:4px;overflow:auto;min-width:0}
+.gameTabs,.pad{display:flex;align-items:stretch;gap:3px;justify-content:center}
+.gameTabs button,.pad button{padding:8px;font:bold 13px Tahoma,Arial}
+.gameTabs button{flex:1;white-space:nowrap}
+.gameTabs .selected{color:navy}
+.gamesWin .cabinet{margin:6px auto;padding:4px;background:#060811;max-width:min(100%,700px)}
+.digits{display:flex;align-items:center;justify-content:space-between;color:#c9cee2;font:13px 'Courier New',monospace;gap:3px;padding:6px 5px 9px}
+.digits b{font-size:16px;color:#ffb75e}
+.cabinet canvas{display:block;width:100%;height:auto;aspect-ratio:432/270;touch-action:none;cursor:crosshair}
+.pad button{min-width:55px}
+.pad [data-action=play]{min-width:110px}
+.pad [data-action=again]{margin-left:auto}
+.hint{margin-top:6px;font-size:13px;padding:6px}
+@container display (max-width:430px){
+  .gameTabs button,.pad button{font-size:12px;padding:8px 3px}
+  .digits{font-size:11px;flex-wrap:wrap}
+  .digits b{font-size:12px}
+  .pad button{min-width:41px}
+  .pad [data-action=play]{min-width:87px}
+  .hint{font-size:12px}
+}
+@container display (max-height:490px){
+  .gamesWin .body{padding:2px}
+  .gamesWin .cabinet{max-width:clamp(190px,calc((100cqh - 239px)*1.6),100%)}
+  .pad button,.gameTabs button{padding:5px 3px}
+  .digits{padding:2px 1px 5px}
+}
+@container display (max-height:365px){
+  .gamesWin .body{display:grid;grid-template-columns:minmax(0,1fr) 72px;align-content:start;gap:3px}
+  .gameTabs{grid-column:1/-1}
+  .gamesWin .cabinet{width:100%;max-width:clamp(144px,calc((100cqh - 138px)*1.6),295px);margin:0 auto;padding:2px}
+  .digits{font-size:10px;gap:0}
+  .digits b{font-size:11px}
+  .pad{flex-direction:column;gap:1px}
+  .pad button,.pad [data-action=play]{min-width:0;width:100%;padding:4px 2px;flex:1}
+  .hint{grid-column:1/-1;font-size:11px;margin:0;padding:4px}
+}

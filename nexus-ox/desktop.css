@@ -1,0 +1,202 @@
+:root{
+  --face:#c0c0c0;
+  --out:inset -1px -1px #181818,inset 1px 1px #fff,inset -2px -2px #777,inset 2px 2px #e3e3e3;
+  --in:inset 1px 1px #707070,inset -1px -1px #fff,inset 2px 2px #161616,inset -2px -2px #dedede;
+  --bar:46px;
+  --blue:#000b8b;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#008080;color:#111;overflow:hidden;font:15px Tahoma,Arial,sans-serif;user-select:none;-webkit-user-select:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{border:0;background:var(--face);box-shadow:var(--out);cursor:pointer;padding:5px 13px;touch-action:manipulation}
+button:disabled{color:#757575;text-shadow:1px 1px white;cursor:default}
+button:active:not(:disabled),button.selected,#start[aria-expanded=true]{box-shadow:var(--in);background:#bdbdbd}
+button:focus-visible{outline:1px dotted currentColor;outline-offset:-5px}
+button,svg,img{-webkit-tap-highlight-color:transparent}
+.icon{width:22px;height:22px;flex-shrink:0;vertical-align:middle;pointer-events:none}
+.raised{background:var(--face);box-shadow:var(--out)}
+.inset{box-shadow:var(--in)}
+hr{margin:4px 2px;border:0;border-top:1px solid #838383;border-bottom:1px solid white}
+h1,h2,h3,p{margin:0}
+#desk,#wall,#crt,#boot,#arena{position:absolute;inset:0}
+#desk{bottom:var(--bar);overflow:hidden;isolation:isolate}
+#wall{background:url(bogaz.webp) center/cover no-repeat;z-index:-1;pointer-events:none}
+[data-theme=night] #wall{filter:brightness(.55) saturate(.85)}
+[data-theme=teal] #wall{background:#008080}
+#crt{position:fixed;pointer-events:none;background:repeating-linear-gradient(#04062a15 0 1px,transparent 1px 3px);z-index:100000}
+.shortcut{
+  position:absolute;width:104px;height:71px;display:flex;flex-direction:column;align-items:center;
+  gap:4px;background:none;box-shadow:none;touch-action:none;justify-content:center;padding:0
+}
+.shortcut .icon{width:40px;height:40px;filter:drop-shadow(2px 2px #00124c66)}
+.shortcut span{white-space:nowrap;padding:2px 3px;color:white;font-size:14px;text-shadow:1px 1px 1px #002b32}
+.shortcut:hover .icon{filter:drop-shadow(1px 2px 2px #031641) brightness(1.1)}
+.shortcut:focus span{background:var(--blue);outline:1px dotted white;text-shadow:none}
+button.shortcut:active:not(:disabled){background:transparent;box-shadow:none}
+.window{position:absolute;display:flex;flex-direction:column;padding:4px;max-height:100%;max-width:100%;filter:drop-shadow(2px 3px 0 #0003);animation:pop .14s ease-out}
+@keyframes pop{from{opacity:.25;transform:scale(.95)}to{opacity:1;transform:none}}
+
+.window.max{inset:0!important;width:100%!important;height:100%;filter:none}
+.titlebar{height:31px;display:flex;align-items:center;padding:3px 4px;gap:6px;background:linear-gradient(90deg,#747474,#b7b7b7);color:#eee;touch-action:none;flex:none}
+.active .titlebar{background:linear-gradient(90deg,#000080,#0e5da9 80%,#6b9dcc);color:white}
+.titlebar strong{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.controls{display:flex;gap:2px}
+.controls button{position:relative;width:23px;height:22px;padding:0}
+.controls button:last-child{margin-left:2px}
+.controls i{position:absolute;left:5px;width:12px;height:11px;top:5px;pointer-events:none}
+.controls [data-action=min] i{border-bottom:3px solid black;width:9px}
+.controls [data-action=max] i{border:2px solid #111;border-top-width:3px}
+.max .controls [data-action=max] i{width:10px;height:9px;top:8px;box-shadow:2px -2px #ccc,3px -3px black}
+.controls [data-action=close] i:before,.controls [data-action=close] i:after{content:"";position:absolute;width:3px;height:15px;top:-2px;left:5px;background:#111;transform:rotate(45deg)}
+.controls [data-action=close] i:after{transform:rotate(-45deg)}
+.body{flex:1;min-height:0;overflow:auto}
+.menubar{display:flex;gap:2px;padding:2px 0}
+.menubar button,.menubar button:active:not(:disabled){background:transparent;box-shadow:none;padding:4px 9px;font-size:14px}
+.menubar button:hover{box-shadow:var(--out)}
+#bar{
+  position:absolute;left:0;right:0;bottom:0;height:var(--bar);background:var(--face);box-shadow:inset 0 1px #ccc,inset 0 3px #fff;
+  display:flex;padding:6px 5px 4px;gap:8px
+}
+#start,#tasks button,#launchList button,#tray{display:flex;gap:7px;align-items:center}
+#start{font-size:17px;gap:5px;font-weight:bold;padding:0 11px 0 6px}
+#start img{width:27px}
+#tasks{min-width:0;display:flex;flex:1;gap:4px;padding-left:9px;border-left:1px solid #808080;box-shadow:inset 1px 0 white}
+#tasks button{width:180px;min-width:0;padding:2px 8px;font-size:14px}
+#tasks button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tasks .selected{font-weight:bold;background:repeating-conic-gradient(#ddd 0% 25%,#eee 25% 50%) 0 0/3px 3px}
+#tray,.status span,.status div{box-shadow:inset 1px 1px #868686,inset -1px -1px #fff}
+#tray{gap:1px;padding:1px 7px}
+#tray button{background:transparent;box-shadow:none;padding:0 3px;height:100%}
+#tray button:hover{background:#eee7}
+#clock{min-width:58px;margin-left:3px;font-size:15px}
+#launcher,#menu,#toast{position:absolute;z-index:900;padding:4px}
+#launcher{bottom:calc(var(--bar) - 2px);left:4px;display:flex;max-height:calc(100% - var(--bar))}
+.brand{font:bold 24px Arial;letter-spacing:-1px;writing-mode:vertical-rl;transform:rotate(180deg);background:linear-gradient(0deg,#00027d,#075fb5);padding:12px 6px;color:#fff}
+.brand b{color:#dbe7f9}
+#launchList{min-width:215px;overflow:auto}
+#menu{min-width:178px}
+#menu button,#launchList button{width:100%;text-align:left;background:transparent;box-shadow:none;padding:8px 15px;display:block}
+#launchList button{display:flex;gap:14px}
+#launchList .icon{width:29px;height:29px}
+#menu button:hover,#launchList button:hover,#menu button:focus-visible{color:white;background:var(--blue)}
+#toast{right:8px;bottom:calc(var(--bar) + 10px);background:#ffffdc;border:1px solid #111;box-shadow:3px 3px #0005;padding:12px 18px;max-width:94vw;pointer-events:none}
+#boot{z-index:1200;background:#050718;color:white;font:bold clamp(22px,5vw,64px) Arial;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;box-shadow:none}
+#boot span{display:flex;align-items:center;gap:.25em;font-style:italic;letter-spacing:-.055em}
+#boot img{width:1.3em}
+#boot em{color:#69c4ff}
+#boot small{font:15px monospace;color:#b8ccff}
+.loader{width:min(310px,70vw);height:14px;border:1px solid #8acafe;padding:2px}
+.loader:before{content:"";width:100%;height:100%;background:repeating-linear-gradient(90deg,#3081fc 0 12px,transparent 12px 15px);animation:loading .93s linear}
+@keyframes loading{from{width:1%}to{width:100%}}
+.guardWin .body{display:flex;flex-direction:column}
+.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.actions button,.bigButton{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:bold;padding:10px 17px;font-size:16px;min-height:46px}
+.actions .icon{width:25px;height:25px}
+.actions button:first-child{outline:1px solid black}
+.actions button:hover,.bigButton:hover{background:#dfdfdf}
+.status{display:flex;gap:3px;margin:0 1px 1px;font-size:13px}
+.status span,.status div{padding:5px 9px;display:flex;align-items:center;gap:6px}
+.status div{flex:1}
+.status i{width:10px;height:10px;background:#10c033;border:1px solid #063d21;box-shadow:inset 1px 1px #88ff61}
+.status .icon{width:16px;height:16px}
+.panel{padding:18px}
+.panel p{line-height:1.5;margin-bottom:12px;user-select:text}
+.panel .actions{margin:18px 0 2px}
+.panel h2{font-size:19px;margin-bottom:14px}
+.panel li{margin-bottom:12px;line-height:1.4}
+.panel ol{padding-left:24px}
+.panel label{display:block;margin:14px 0 6px}
+.panel select,.panel input[type=text]{background:white;padding:6px;min-width:160px;max-width:100%}
+
+/* Savunma oyunu */
+#arena{background:#09104612;z-index:1000;pointer-events:none;touch-action:manipulation}
+#hud,.cover{pointer-events:auto}
+#hud{display:flex;gap:7px;align-items:center;margin:0 2px}
+#hud button{font-size:13px;height:32px;padding:4px 9px;font-weight:bold}
+.cover{position:absolute;inset:0;display:grid;place-items:center;background:#0c124c57;backdrop-filter:blur(4px)}
+.gameDialog{width:410px;max-width:96%;max-height:98%;overflow:auto;padding:4px;text-align:center;animation:pop .2s ease}
+.gameDialog form{margin-top:15px}
+.gameDialog input{width:50%}
+.gameDialog form button{padding:9px}
+.result{font-size:28px;padding:12px}
+table{border:2px inset #ddd;background:white;width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:6px 7px;word-break:break-word}
+th{background:#ddd;font-size:14px;box-shadow:var(--out)}
+td:last-child{font-family:monospace;font-weight:bold}
+tr:nth-child(even){background:#efefff}
+.msg{text-align:center;font-size:14px;margin-top:12px;color:#434343}
+
+/* Masaüstü programları */
+.system img{float:left;width:70px;margin:0 16px 10px 0}
+fieldset{clear:both;margin:10px 0 4px;padding:14px;border:2px groove #eee}
+.system fieldset p{margin:0;line-height:1.8}
+.toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:6px 3px}
+.toolbar button,.toolbar select,.fileAction{padding:6px 10px;font-size:14px}
+.toolbar input{width:120px;flex:1;padding:4px;user-select:text}
+.list{min-height:180px;max-height:56vh;overflow:auto;padding:10px;background:white}
+.fileRow,.filename{display:flex;align-items:center;gap:8px}
+.fileRow{justify-content:space-between;margin-bottom:5px}
+.filename{box-shadow:none;background:none;text-align:left;padding:6px;overflow-wrap:anywhere}
+.filename:hover{background:var(--blue);color:#fff}
+.fileAction{flex-shrink:0}
+.notesWin .body,.filesWin .body,.trashWin .body{display:flex;flex-direction:column}
+.max .list{flex:1;max-height:none}
+textarea{flex:1 0 255px;resize:none;display:block;border:0;width:100%;font:16px/1.5 'Courier New',monospace;padding:10px;user-select:text;outline:none}
+.terminal{min-height:245px;height:100%;max-height:64vh;overflow:auto;background:#0d0d10;color:#c4ffbf;padding:12px;user-select:text;cursor:text}
+.terminal pre,.terminal form,.terminal input{font:16px/1.4 'Courier New',monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.terminal form{display:flex}
+.terminal input{color:inherit;outline:0;border:none;background:none;flex:1;min-width:0}
+.max .terminal{max-height:none}
+.paper{background:#999;padding:4px}
+.paper canvas{display:block;width:100%;max-width:105vh;background:white;touch-action:none;cursor:crosshair}
+#colors{display:flex;padding:10px;flex-wrap:wrap;gap:5px}
+#colors button{padding:0;width:27px;height:27px}
+#colors button.chosen{outline:2px solid black;outline-offset:1px}
+@media(max-aspect-ratio:5/4){
+  #wall{background-size:cover;background-position:84% center}
+}
+@container display (max-width:760px){
+  #bar,#desk,#launcher,#toast{--bar:43px}
+  .shortcut{width:91px}
+  .shortcut span{font-size:13px}
+  .shortcut .icon{width:38px;height:38px}
+  #bar{gap:5px}
+  #start{padding:0 7px;font-size:15px}
+  #start img{width:23px}
+  #tray{padding:0 3px}
+  #tray .icon{width:19px}
+  #clock{min-width:44px;font-size:13px}
+  #tasks{padding-left:4px;overflow-x:auto;scrollbar-width:none}
+  #tasks button{min-width:34px;justify-content:center;padding:2px 5px}
+  #tasks button:has(~button) span,#tasks button+button span{display:none}
+  .controls button{height:26px;width:28px}
+  .controls i{left:7px;top:7px}
+  .titlebar{height:34px}
+  .window:not(.max){max-width:calc(100% - 12px)}
+}
+@container display (max-width:560px){
+  .actions{gap:8px}
+  .actions button{gap:5px;padding:7px 9px;min-height:41px;font-size:14px}
+  .actions .icon{width:21px;height:21px}
+  .panel{padding:14px 10px}
+  .status{font-size:12px}
+  .status span,.status div{padding:5px}
+  #hud{gap:4px;margin:0}
+  #hud button{font-size:13px;padding:2px 7px}
+  #colors{padding:8px 5px;gap:4px}
+  #colors button{height:22px;width:22px}
+}
+@container display (max-width:365px){
+  #hud{gap:4px}
+  .actions button{padding:7px;font-size:13px}
+  .controls button{width:23px}
+  .controls i{left:5px}
+}
+@container display (max-height:520px){
+  .actions button{min-height:34px;padding:4px 9px;font-size:14px}
+  .status{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:after,*:before{animation:none!important}
+}

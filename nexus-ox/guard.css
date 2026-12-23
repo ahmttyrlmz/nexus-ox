@@ -1,0 +1,92 @@
+#score{font:14px 'Courier New',monospace;padding:5px 6px;box-shadow:var(--in)}
+#lives{display:flex;align-items:center;gap:2px;padding:3px 5px;box-shadow:var(--in)}
+#lives .icon{width:19px;height:19px;margin-right:1px}
+#lives i{width:5px;height:14px;background:#008000;box-shadow:inset 1px 1px #003f00}
+#lives .lost{background:#aaa;box-shadow:inset 1px 1px #888}
+.guardWin .body{font-size:14px;overflow:auto}
+.guardHead,.folderbar{display:flex;gap:10px;align-items:center}
+.guardHead{margin:2px 3px 8px;flex:none;color:#fff;padding:8px 15px;background:linear-gradient(111deg,#001747,#003190 70%,#226eab)}
+.guardHead .icon{width:42px;height:42px}
+.guardHead b{font:bold italic 22px Arial;letter-spacing:-.6px}
+.guardHead i{color:#fbd250}
+.guardHead button{margin-left:auto;color:#111}
+.guardHead p{font-size:13px}
+.guardWin .body button{padding:6px 12px}
+.guardTabs{display:flex;align-items:flex-end;flex:none;margin:0 7px}
+.guardTabs [aria-pressed=true]{padding-top:9px!important;background:#ddd;font-weight:bold}
+.guardTabs button{white-space:nowrap}
+.tabPage{flex:1;margin:0 4px 4px;padding:14px;min-width:0}
+.scanTools,.scanLine,.cleanRow{display:flex;align-items:center;gap:9px;justify-content:space-between}
+.scanTools select,.catalog select{padding:5px;background:white}
+.scanTools select{flex:1;min-width:0;width:0}
+.scanTools button,.cleanRow button{font-weight:bold;white-space:nowrap}
+.scanLine{margin:13px 0 5px;font:13px Tahoma,Arial;min-height:17px}
+#scanFile{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.progress99{height:19px;padding:3px}
+.progress99 i{display:block;height:100%;background:repeating-linear-gradient(90deg,#000080 0 10px,transparent 10px 12px)}
+#report{margin:12px 0 6px;line-height:1.35}
+#findings{background:white;height:104px;overflow:auto;padding:4px;font-size:13px}
+#findings label{display:flex;align-items:center;padding:5px 2px;gap:6px;cursor:pointer}
+#findings label:hover{background:#e1edff}
+#findings label:has(input:checked){background:#d7e6ff}
+#findings input{accent-color:navy}
+#findings small{display:block;color:#383a43;font-size:12px}
+.cleanRow{margin-top:9px}
+#fileCount{font-size:12px}
+.tabPage:not([data-page=check]){min-height:242px}
+.tabPage:not([data-page=check]) p{margin:12px 0;line-height:1.55}
+.log{margin-top:8px;background:white;padding:6px;white-space:pre;height:124px;overflow:auto;font:13px/1.8 Tahoma,sans-serif}
+@container display (max-width:455px){
+  .guardWin .body{font-size:12px}
+  .guardHead{padding:6px}
+  .guardHead b{font-size:17px}
+  .guardHead .icon{width:28px;height:28px}
+  .tabPage{padding:8px}
+  .guardWin .body button{padding:7px 5px}
+  .guardTabs{margin-inline:2px}
+  .guardWin .status span{font-size:11px}
+}
+@container display (max-height:470px){
+  .guardHead{display:none}
+  .guardWin .body{display:block}
+  .guardTabs{margin-top:6px}
+  #findings{height:78px}
+}
+.folderbar{padding:7px 9px;background:#777;color:white;font-weight:bold}
+.mailWin .body{display:flex;flex-direction:column;font:14px Tahoma,Arial}
+.mailRows{background:white;margin:4px;flex:none;padding:2px}
+.mailRows>div,.mailRows button{display:grid;grid-template-columns:26% 1fr 22%;width:100%;text-align:left}
+.mailRows button{background:white;box-shadow:none;padding:0}
+.mailRows b,.mailRows span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:6px}
+.mailRows b{background:var(--face);box-shadow:var(--out);font-weight:normal}
+.mailRows button.reading{background:navy;color:white}
+.letter{background:white;margin:0 4px 4px;flex:1 0 170px;padding:12px;line-height:1.5}
+.letter p{white-space:pre-line;margin:8px 0 14px}
+.attachment{padding:6px 10px}
+#symptoms{position:absolute;inset:0;pointer-events:none}
+.phantom{position:absolute;pointer-events:auto;font-size:13px;padding:3px;max-width:98%;box-shadow:var(--out),2px 3px #0005}
+.phantom .titlebar{height:26px}
+.phContent{display:flex;gap:10px;align-items:center;padding:14px;min-width:216px}
+.happy .phContent{padding:0}
+.happy canvas{display:block;width:100%}
+.marburg:not(.phantom){position:absolute;inset:0;z-index:790;pointer-events:none}
+#desk.waiting .shortcut,#desk.waiting .shortcut *{cursor:progress}
+@media(prefers-reduced-motion:no-preference){
+  #desk.slow .window:not(.guardWin,.gamesWin){transition:top var(--lag) linear,left var(--lag) linear}
+}
+.errorIcon{display:block;position:relative;border-radius:50%;background:radial-gradient(at 36% 28%,#ff5642,#d00500 62%,#8b0000);border:1px solid #680000;box-shadow:1px 1px 1px #0008;width:29px;height:29px;flex-shrink:0}
+.errorIcon:before,.errorIcon:after{content:"";position:absolute;left:43%;top:14%;width:15%;height:72%;background:white;transform:rotate(45deg)}
+.errorIcon:after{transform:rotate(-45deg)}
+.marburg:not(.phantom) .errorIcon{position:absolute}
+#desk:has(.guardWin.active) .marburg:not(.phantom){z-index:1}
+@container display (max-width:430px){
+  #lives{gap:1px;padding:2px 3px}
+  #lives i{width:4px;height:12px}
+  #lives .icon{width:15px}
+  .mailRows>div,.mailRows button{grid-template-columns:25% 1fr 23%;font-size:12px}
+  .mailRows b,.mailRows span{padding:7px 3px}
+  .letter{font-size:13px}
+}
+@container display (max-height:450px){
+  .mailWin .body{display:block}
+}

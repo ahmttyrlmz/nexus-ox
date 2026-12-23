@@ -1,0 +1,87 @@
+.webWin{height:min(478px,96%);display:flex}
+.webWin .body{display:flex;flex-direction:column}
+.navTools,.address{display:flex;align-items:center;gap:3px;flex:none;padding:4px;border-bottom:1px solid #888;box-shadow:0 1px white}
+.navTools button{display:flex;align-items:center;gap:5px;background:none;box-shadow:none;font-size:13px;padding:3px 5px}
+.navTools button:hover:not(:disabled){box-shadow:var(--out)}
+.navTools b{color:#0c7096;font-size:21px;line-height:22px;text-shadow:1px 1px #09265b;font-family:Arial}
+.navTools button:disabled b{color:#999;text-shadow:1px 1px white}
+.navTools button:nth-child(3) b{color:green}
+.navTools button:nth-child(4) b{color:#a73219}
+.navTools button:nth-child(5) b{color:#ffcb12}
+.navTools img{margin-left:auto;width:29px}
+.address{font-size:14px;gap:7px;padding-inline:8px}
+.address input{min-width:0;flex:1;background:white;padding:4px 6px;user-select:text}
+.viewport{flex:1;min-height:0;margin:4px;background:white;padding:2px}
+.site{height:100%;overflow:auto;color:#08095d;background:#fff;container-type:inline-size}
+.gold,.gold button{cursor:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="25" height="29"><path d="M2 2v22l6-6 5 9 4-2-5-9h9Z" fill="gold" stroke="black" stroke-width="2"/></svg>') 2 2,auto}
+.webWin .status small{font-size:12px}
+.site{font:14px Arial,sans-serif;color:#111}
+.mast{background:linear-gradient(90deg,#031c44 1%,#0b3766 27%,transparent 65%),url(bogaz.webp) right 60%/78% auto no-repeat #132955;
+  height:110px;padding:15px 6%;color:#fff;text-shadow:1px 2px 2px #071636;border-bottom:2px solid #000c37}
+.mast h1{font:bold italic 54px/.97 Georgia,serif;letter-spacing:-3px}
+.mast b{display:block;margin:8px 0 0;font: bold 13px Arial;color:#ffda84}
+.dateline,.search99{display:flex;align-items:center;justify-content:space-between;padding:5px 4%}
+.dateline{background:#ffde8e;border-bottom:1px solid #ad8340;font:12px Tahoma,Arial;color:#251406}
+.dateline button,.directory button,.subsite [data-home]{background:none;box-shadow:none;color:#0000a5;text-decoration:underline;cursor:pointer}
+.dateline button{padding:0;font-weight:bold}
+.search99{font-weight:bold;background:#e5ecf5;color:#0e3458;gap:8px;padding-block:8px;border-bottom:1px solid #8ba0b5}
+.search99 input{flex:1;min-width:0;border:2px inset #dadada;font-weight:400;user-select:text}
+.search99 button,.subsite button{padding:4px 15px}
+.directory{display:grid;grid-template-columns:1fr 1fr;margin:0 4%}
+.directory button{font:bold 17px 'Times New Roman',serif;text-align:left;padding:11px 3px 11px 12px;border-bottom:1px dotted #a7b1bd;text-decoration:none;position:relative}
+.directory button:before{content:"";width:5px;height:5px;background:#ca7300;position:absolute;top:18px;left:0}
+.directory button:hover,.dateline button:hover,.subsite [data-home]:hover{color:#b20000}
+.directory small{display:block;color:#424047;font:13px Arial;margin-top:3px}
+.nothing{padding:8px 4%}
+.subsite{text-align:center}
+.subsite h2{font:italic bold 26px Georgia;color:white;background:#09305a;border-bottom:4px solid #e1b347;padding:9px}
+.inside{margin:13px 0}
+.inside p,.inside h3{margin:10px auto}
+.memory{margin:auto;display:grid;grid-template-columns:repeat(4,38px);justify-content:center;gap:2px}
+.memory button{height:36px;padding:0;font:bold 19px monospace;color:#000064}
+.memory button:disabled{background:#dbf0d8;color:#306026;box-shadow:var(--in)}
+.fm{background:#161b18;color:#ebc06a;width:230px;font:32px monospace;box-shadow:var(--in);padding:13px;margin:20px auto}
+.papers{display:flex;justify-content:center;gap:6px}
+.papers button{width:46%;padding:5px;font-size:13px}
+.papers button:before{content:"";display:block;width:100%;height:100px;background:url(bogaz.webp) center/cover;margin-bottom:5px}
+.papers button+button:before{filter:brightness(.55) saturate(.85)}
+@container display (max-width:570px){
+  .navTools button{flex:1;padding:2px;flex-direction:column;font-size:11px;gap:3px;min-width:0;white-space:nowrap}
+  .navTools img{display:none}
+  .navTools button:nth-child(4){font-size:0;gap:0}
+  .navTools button:nth-child(4):after{content:"Giriş";font-size:11px;margin-top:3px}
+  .address input{font-size:13px}
+  .webWin:not(.max){height:min(463px,94%)}
+}
+@container(max-width:403px){
+  .mast{height:95px;background-size:100% 100%,cover}
+  .mast h1{font-size:42px}
+  .mast b{font-size:11px}
+  .dateline,.search99{font-size:11px;padding-inline:3%}
+  .directory button{font-size:15px;padding-block:8px}
+  .directory small{font-size:12px}
+  .search99 button{padding:4px 8px}
+}
+@container display (max-height:480px){
+  .webWin:not(.max){height:97%}
+  .mast{height:70px;padding:8px 5%}
+  .mast h1{font-size:36px}
+  .mast b{font-size:11px;margin-top:4px}
+  .directory button{padding-block:8px;font-size:14px}
+  .directory button:before{top:14px}
+  .directory small{display:none}
+}
+@container display (max-height:365px){
+  .navTools,.address{padding:2px 4px}
+  .webWin .status,.mast b,.dateline span{display:none}
+  .mast{height:33px;padding:4px 8px}
+  .mast h1{font-size:24px;letter-spacing:-1px}
+  .dateline{position:absolute;top:4px;right:4px;color:#fff;background:#041945bd;border:0}
+  .dateline button{color:white}
+  .search99{padding-block:3px}
+  .directory button{padding-block:4px}
+  .directory button:before{top:10px}
+  .navTools button{font-size:0;gap:0}
+  .navTools button:nth-child(4):after{display:none}
+  .site{position:relative}
+}

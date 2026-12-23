@@ -1,0 +1,22 @@
+# Local binaries, model weights and build cache
+*.dll
+*.exe
+*.pdb
+*.gguf
+*.part
+*.zip
+.cache/
+*.WebView2/
+.vs/
+# Local state
+.env
+.env.*
+*.log
+*.key
+*.tmp
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
+

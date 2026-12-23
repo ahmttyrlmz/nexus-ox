@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#c5c5c5">
+<title>Nexus OX • İstanbul 1999</title>
+<link rel="icon" href="logo.svg">
+<link rel="preload" href="crt99.webp" as="image">
+<link rel="preload" href="bogaz.webp" as="image">
+<link rel="preload" href="oda99.webp" media="(min-aspect-ratio:85/100)" as="image">
+<link rel="preload" href="dikey99.webp" as="image" media="(max-aspect-ratio:84/100)">
+<link href="desktop.css" rel="stylesheet">
+<link href="monitor.css" rel="stylesheet">
+<link href="navigator.css" rel="stylesheet">
+<link href="guard.css" rel="stylesheet">
+<link href="games.css" rel="stylesheet">
+<link href="network.css" rel="stylesheet">
+<link href="portals.css" rel="stylesheet">
+<script defer src="icons.js"></script>
+<script defer src="desktop.js"></script>
+<script defer src="programs.js"></script>
+<script defer src="network.js"></script>
+<script defer src="chat.js"></script>
+<script defer src="portals.js"></script>
+<script defer src="webview.js"></script>
+<script defer src="navigator.js"></script>
+<script defer src="signatures.js"></script>
+<script defer src="guard.js"></script>
+<script defer src="games.js"></script>
+<script defer src="room.js"></script>
+</head>
+<body>
+<div id="room">
+<button id="sit" aria-label="Bilgisayara geç">
+  <span id="welcome">
+    <span class="oxTitle"><img src="logo.svg" alt="">Nexus <em>OX</em></span>
+    <span class="invite"><span class="pointer">▶</span> Bilgisayara geç</span>
+    <small>Tıkla veya kaydır</small>
+  </span>
+</button>
+</div>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs><clipPath id="tubeEdge" clipPathUnits="objectBoundingBox">
+    <path d="M.025 .012 Q.5 -.01 .975 .012 Q.995 .013 .996 .041 Q1.004 .50 .996 .963 Q.995 .988 .975 .991 Q.5 1.009 .025 .991 Q.005 .988 .004 .963 Q-.004 .5 .004 .041 Q.005 .013 .025 .012Z"/>
+  </clipPath></defs>
+</svg>
+<div id="monitor" inert>
+<div id="wideWall" aria-hidden="true"></div>
+<div id="surround" aria-hidden="true"></div>
+<div id="glass">
+<main id="desk" aria-label="Nexus OX masaüstü">
+  <div id="wall" aria-hidden="true"></div>
+  <div id="shortcuts"></div>
+  <div id="windows"></div>
+  <div id="symptoms"></div>
+  <section id="arena" hidden aria-label="Nexus Guard"></section>
+</main>
+<footer id="bar">
+  <button id="start" aria-expanded="false"><img src="logo.svg" alt="">Başlat</button>
+  <div id="tasks"></div>
+  <div id="hud">
+    <span id="lives" aria-label="Sistem sağlığı"></span>
+    <output id="score" title="Puan"></output>
+    <button id="scan" title="Nexus Guard ile tara (F8)">Tara</button>
+    <button id="pause" title="Duraklat (Esc)" aria-label="Duraklat">Ⅱ</button>
+  </div>
+  <div class="inset" id="tray">
+    <button id="chatTray" aria-label="Nexus Sohbet" title="Nexus Sohbet"></button>
+    <button id="netTray" aria-label="Modem" title="Modem"></button>
+    <button id="sound"></button>
+    <button id="fullscreen" title="Tam ekran" aria-label="Tam ekran"></button>
+    <button id="clock"></button>
+  </div>
+</footer>
+<section id="launcher" class="raised" hidden>
+  <div class="brand">NEXUS <b>OX</b></div>
+  <div id="launchList"></div>
+</section>
+<section id="menu" class="raised" hidden></section>
+<aside id="dm" hidden class="raised">
+  <button id="readDM"></button><button id="dismissDM" aria-label="Bildirimi kapat">×</button>
+</aside>
+<div id="toast" hidden role="status"></div>
+<section id="crash" hidden aria-label="Nexus OX mavi ekranı" role="dialog" aria-modal="true"></section>
+<div id="crt" hidden></div>
+<div class="glint" aria-hidden="true"></div>
+<output id="osd" hidden></output>
+<button id="boot" aria-label="Açılışı geç" hidden>
+  <span class="post">NX BIOS v4.51 &nbsp; • &nbsp; 1999<br>Intel Pentium II &nbsp;266 MHz<br>Memory Test: 65536 KB &nbsp;OK<br><br>Primary Master &nbsp; 4.3 GB IDE<br>Secondary Master &nbsp; CD-ROM<br><br>Nexus OX yükleniyor_</span>
+  <span class="splashTitle"><img src="logo.svg" alt="">Nexus <em>OX</em></span>
+  <span class="loader"></span>
+  <small>Bilgisayar başlatılıyor…</small>
+</button>
+</div>
+<div class="hardware">
+  <button data-adjust="light" data-by="-1" title="Parlaklığı azalt" aria-label="Parlaklığı azalt"></button>
+  <button data-adjust="light" data-by="1" title="Parlaklığı artır" aria-label="Parlaklığı artır"></button>
+  <button data-adjust="contrast" data-by="-1" title="Kontrastı azalt" aria-label="Kontrastı azalt"></button>
+  <button data-adjust="contrast" data-by="1" title="Kontrastı artır" aria-label="Kontrastı artır"></button>
+  <button id="leave" aria-label="Masadan kalk" title="Masadan kalk"></button>
+</div>
+</div>
+<noscript>Masaüstünü çalıştırmak için JavaScript’i etkinleştir.</noscript>
+</body>
+</html>
