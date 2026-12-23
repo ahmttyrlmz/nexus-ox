@@ -4,7 +4,9 @@
 
 **Bir telefon hattı. Üç çevrimiçi arkadaş. Kapatmakla bitmeyen pencereler.**
 
-[Hemen oyna](#hemen-oyna) · [Oyun rehberi](nexus-ox/README.md) · [Windows kurulumu](#windows-sürümü) · [Katkıda bulun](#katkıda-bulun)
+**[Windows için indir · 32 MB](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Windows.zip)** &nbsp; · &nbsp; **[Yapay zekâ dahil tam paket · 1,31 GB](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Tam.zip)**
+
+[Kaynak ZIP · 5,7 MB](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Kaynak.zip) · [Oyun rehberi](nexus-ox/README.md) · [Windows kurulumu](#windows-sürümü) · [Katkıda bulun](#katkıda-bulun)
 
 ![İstanbul’da akşam olurken masada seni bekleyen 1999 model ev bilgisayarı](docs/screens/oda.jpg)
 
@@ -18,7 +20,7 @@ Nexus OX, Türkçe bir retro bilgisayar simülasyonu ve hayatta kalma oyunu. İs
 
 ## Hemen oyna
 
-Kaynak ZIP’ini bir klasöre çıkar. En hızlı başlangıç için **`nexus-ox/index.html`** dosyasını tarayıcıda aç. Masaya tıkla, **Bağlan** düğmesine bas ve modemin sesini dinle.
+[Kaynak ZIP’ini](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Kaynak.zip) bir klasöre çıkar. En hızlı başlangıç için **`nexus-ox/index.html`** dosyasını tarayıcıda aç. Masaya tıkla, **Bağlan** düğmesine bas ve modemin sesini dinle.
 
 | | Tarayıcı | Yerel PHP | Windows x64 |
 | --- | :---: | :---: | :---: |
@@ -71,7 +73,7 @@ Tarayıcıda [yerel PHP sürümünü aç](http://127.0.0.1:8742/index.php). Skor
 
 ## Windows sürümü
 
-**Hazır paketle** oynamak için ZIP’i tamamen çıkar. İki klasörü yan yana tut ve `Nexus-OX-Windows\NexusOX.exe` dosyasını çalıştır. Uygulama dijital imza içermez.
+[Windows paketini](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Windows.zip) veya [sohbet modelini içeren tam paketi](https://github.com/ahmttyrlmz/nexus-ox/releases/download/v6.0.0/Nexus-OX-6.0.0-Tam.zip) indir. [Sürüm notlarında](https://github.com/ahmttyrlmz/nexus-ox/releases/tag/v6.0.0) dosyaları ve doğrulama değerlerini bulabilirsin. ZIP’i tamamen çıkar. İki klasörü yan yana tut ve `Nexus-OX-Windows\NexusOX.exe` dosyasını çalıştır. Uygulama dijital imza içermez.
 
 **Kaynaktan derlemek için** Windows x64, .NET Framework 4.8 ve [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) gerekir. Ana klasörde PowerShell aç.
 
